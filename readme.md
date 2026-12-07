@@ -1,6 +1,6 @@
 <!-- <h1-author-title-year> -->
 
-# Virginia Satir, John Banmen, Jane Gerber - Das Satir-Modell (1995)
+# Virginia Satir, John Banmen, Jane Gerber - Das Satir-Modell: Familientherapie und ihre Erweiterung (1995)
 
 <!-- </h1-author-title-year> -->
 
@@ -8,7 +8,7 @@
 
 <!-- <cover-image> -->
 
-![Virginia Satir, John Banmen, Jane Gerber - Das Satir-Modell (1995)](OEBPS/images/401.avif)
+![Virginia Satir, John Banmen, Jane Gerber - Das Satir-Modell: Familientherapie und ihre Erweiterung (1995)](OEBPS/images/401.avif)
 
 <!-- </cover-image> -->
 
