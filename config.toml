@@ -1,6 +1,9 @@
 # Book metadata. Uncomment the fields that apply.
+title = "Das Satir-Modell"
 # title = ""
+subtitle = "Familientherapie und ihre Erweiterung"
 # subtitle = ""
+author = ["Virginia Satir", "John Banmen", "Jane Gerber"]
 # author = ""
 # author = [
 #     { name = "Author 1", url = "https://a1.org/" },
@@ -9,27 +12,71 @@
 # editor = ""
 # compiler = ""
 # introducer = ""
+translator = ["Theo Kierdorf", "Hildegard Höhr"]
 # translator = ""
 # contributor = ""
 # subject = ""
+publisher = "Junfermann Verlag"
 # publisher = { name = "", url = "" }
 # publisher_url = ""
+date = "1995-06-30"
 # date = 2025
+edition = 4
 # edition = 1
+extent = "400 pages"
 # extent = "123 pages"
+language = "de"
 # language = "en"
+isbn = "387387167X"
 # isbn = "" # Use a string to preserve leading zeroes.
 # asin = ""
 # doi = ""
+goodreads = 75988595
 # goodreads = 0
+store_url = "https://www.amazon.de/dp/387387167X"
 # store_url = ""
 # cover_image = "075-level/001.tiff"
+description = """
+Virginia Satir glaubte,
+daß Menschen das, was ihnen zu erfüllen bestimmt ist,
+auch tatsächlich erfüllen können;
+daß sie ihre Möglichkeiten auf positivere,
+effektivere Weise nutzen und sich mehr Möglichkeiten erschließen können,
+zu größerer Freiheit und größerer persönlicher Kraft zu gelangen.
+
+Und diese Überzeugung veranlaßte sie dazu,
+in alle Winkel der Welt zu reisen und Hoffnung,
+neue Perspektiven und neue Wege der Familientherapie zu verbreiten,
+sowie ganz allgemein die Botschaft,
+jeder Mensch solle in jeder erdenklichen Weise an der Entwicklung des menschlichen Potentials arbeiten.
+
+Das vorliegende Buch handelt von jenem soeben skizzierten Modell des menschlichen Wachstums.
+Es beschreibt Virginia Satirs Überzeugungen,
+ihre innovativen Methoden zur Herbeiführung von Veränderungen,
+und die Hilfsmittel zur Einleitung von Wachstumsprozessen,
+die sie über viele Jahre entwickelte und immer wieder verbesserte.
+
+Das Buch handelt nicht von Pathologie,
+sondern von menschlicher Würde, Kraft und Manifestation des höheren Bewußtseinszustandes.
+
+"Ich hoffe sehr, daß dieses Buch
+einen wichtigen Platz in den Herzen und Köpfen möglichst vieler Menschen einnehmen wird,
+bei Therapeuten aller Richtungen sowie auch bei all jenen,
+die in therapeutischen Berufen tätig,
+und an der Entwicklung des menschlichen Potentials interessiert sind.
+
+Nachdem ich über 50 Jahre lang in diesem Bereich gearbeitet habe,
+sind meine Erwartungen hinsichtlich der Fähigkeit des menschlichen Geistes,
+diese Welt zu einem besseren Ort zu machen, immer noch sehr hoch.
+Ich hoffe, daß viele von Ihnen sich mir anschließen werden,
+damit dieser Traum noch zu unseren Lebzeiten in Erfüllung gehen möge." - Virginia Satir
+"""
 # description = """
 # Book description.
 # """
 
 # Cover pages follow the content pages. The spine shares the back cover page.
-num_pages = 0
+num_pages = 400
 front_cover_page = { expr = "{num_pages} + 1" }
 back_cover_page = { expr = "{num_pages} + 2" }
 spine_cover_page = { expr = "{back_cover_page}" }
@@ -41,15 +88,15 @@ color_pages = []
 # image_pages defaults to color_pages, including the covers.
 
 # Physical dimensions before unbinding.
-page_width_mm = 0
-page_height_mm = 0
-pages_block_depth_mm = 0
+page_width_mm = 169
+page_height_mm = 240
+pages_block_depth_mm = 30.6
 # Override the default softcover allowances if needed.
-book_width_mm = { expr = "{page_width_mm} + 0.5" }
+book_width_mm = 170
 book_height_mm = { expr = "{page_height_mm}" }
-book_depth_mm = { expr = "{pages_block_depth_mm} + 0.6" }
+book_depth_mm = 31.5
 # Unbinding removes 5 mm by default. Override individual widths when measured.
-unbinded_page_width_mm = { expr = "{page_width_mm} - 5" }
+unbinded_page_width_mm = 167
 unbinded_page_width_front_top_mm = { expr = "{unbinded_page_width_mm} + 0" }
 unbinded_page_width_front_bottom_mm = { expr = "{unbinded_page_width_mm} + 0" }
 unbinded_page_width_back_top_mm = { expr = "{unbinded_page_width_mm} + 0" }
@@ -62,7 +109,7 @@ text_block_height_mm = 0
 # Scanner limits and the physical edge fed into the scanner first.
 max_scan_width_mm = 215.88
 max_scan_height_mm = 355.567
-scan_top_edge = "inside"
+scan_top_edge = "top"
 outside_edge_detection_min_margin_mm = 2.0
 scan_margin_mm = 10
 scan_resolution = 600
@@ -111,8 +158,8 @@ tessdata_base_url = "https://github.com/tesseract-ocr/tessdata_best/raw/main"
 # epub_text_format = "html"
 # epub_images_directory_path = "OEBPS/images"
 
-github_repo_owner = ""
-github_repo_name = ""
+github_repo_owner = "milahu"
+github_repo_name = "virginia-satir-das-satir-modell-1995"
 # URLs can reference other top-level config values by name.
 canonical_url_base = "https://{github_repo_owner}.github.io/{github_repo_name}/"
 git_repo_mirror_urls = [
@@ -126,6 +173,14 @@ git_repo_mirror_urls = [
 ]
 
 # Original edition. Uncomment the table header and the fields that apply.
+[original]
+language = "en"
+title = "The Satir Model"
+subtitle = "Family Therapy and Beyond"
+date = 1991
+isbn = "0831400781"
+goodreads = 129035597
+store_url = "https://www.amazon.com/dp/0831400781"
 # [original]
 # language = "en"
 # title = "Some Title"
